@@ -39,6 +39,7 @@ function lexicalAnalysis(inputStr) {
                 value: Number(buf),
                 tokenType: "num"
             };
+            //slice(x)で先頭からx個だけ取り除いた文字列を取得できる
             inputStr = inputStr.slice(i);
             return result;
         }
