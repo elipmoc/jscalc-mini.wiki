@@ -31,6 +31,7 @@ function lexicalAnalysis(inputStr) {
     function numParser() {
         let i = 0;
         let buf = "";
+        //isNaNで文字が数字かどうか判定できる
         while (isNaN(inputStr[i]) == false) {
             buf += inputStr[i];
             i++;
