@@ -11,6 +11,7 @@ function buttonClick() {
     let result = calc(document.getElementById("input").value);
     let tokenResult =
         document.getElementById("tokenResult");
+// resultの値を字句解析結果テキストエリアに表示させる
     tokenResult.value = result;
 }
 
