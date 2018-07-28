@@ -1,3 +1,4 @@
+```JavaScript
 //数値を返すだけの式木
 class NumExpr {
     constructor(num) {
