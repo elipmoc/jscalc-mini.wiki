@@ -13,21 +13,23 @@ class NumExpr {
 
 //2つの式に演算子を適応した結果を返す式木
 class OpExpr {
-    constructor(leftExpr, rightExpr, op) {
+    constructor(leftExpr, rightExpr, opChar) {
         this.leftExpr = leftExpr;
         this.rightExpr = rightExpr;
-        this.op = op;
+        this.opChar = opChar;
     }
     result() {
-        switch (this.op) {
+        //JavaScriptの分割代入という機能を使用
+        const [left, right] = [this.leftExpr.result(), this.rightExpr.result()];
+        switch (this.opChar) {
             case "+":
-                return this.leftExpr.result() + this.rightExpr.result();
+                return left + right;
             case "-":
-                return this.leftExpr.result() - this.rightExpr.result();
+                return left - right;
             case "*":
-                return this.leftExpr.result() * this.rightExpr.result();
+                return left * right;
             case "/":
-                return this.leftExpr.result() / this.rightExpr.result();
+                return left / right;
         }
     }
 }
