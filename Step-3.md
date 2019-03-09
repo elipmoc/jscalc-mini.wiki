@@ -1,10 +1,7 @@
 
-main.jsを書き換えます
+main.jsのbuttonClick関数を書き換えます。
 
 ```JavaScript
-
-//計算ボタンが押された時にbuttonClickが呼ばれるようにする
-document.getElementById("button").onclick = buttonClick;
 
 //計算ボタンが押された時に呼ばれる関数
 function buttonClick() {
@@ -27,3 +24,11 @@ function lexicalAnalysis(inputStr) {
 
 
 ```
+
+calcという計算式を処理して結果を返す関数を定義して、
+buttonClick関数でそれを呼び出すようにします。
+先ほど、alertで表示していたものをcalc関数に引数として渡しています。
+
+さらにcalc関数はlexicalAnalysis関数を呼び出します。
+lexicalAnalysisは字句解析処理をする関数になります。
+字句解析の処理は複雑なのでとりあえず"hogehoge"と返すだけにしておきます。
