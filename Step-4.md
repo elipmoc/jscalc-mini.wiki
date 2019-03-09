@@ -71,3 +71,6 @@ function lexicalAnalysis(inputStr) {
 切り出しの方法は
 inputStr[0]などでinputStrの文字を取り出し、照合をして合っていたらtokenとして切り出す。
 そして、inputStr.slice関数でinputStrから文字を取り除く。
+
+ ["+", "-", "*", "/"].includesは便利な関数だ。
+配列.includes(含まれているか調べたい値)で、配列に値が含まれていたらtrueを返す。
