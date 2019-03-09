@@ -1,4 +1,4 @@
-main.jsの下に次のものを追加
+main.jsの一番下に次のものを追加
 
 ```JavaScript
 /*
