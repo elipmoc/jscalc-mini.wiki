@@ -1,4 +1,7 @@
 main.jsのbuttonClickを修正
+calcの返り値tokenListをtokenListToStringという関数に渡しその返り値を表示するように修正。
+
+tokenListToStringはtokenListをわかりやすい文字列へと変換する関数。
 
 ```JavaScript
 //計算ボタンが押された時に呼ばれる関数
