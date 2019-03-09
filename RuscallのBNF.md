@@ -1,4 +1,6 @@
 BNF
+
+```
 :program       := {:stmt} :skip_many
 :stmt          := :skip_many (
                         :infix |
@@ -55,3 +57,4 @@ BNF
 :dec_func      := :id :skip_many '::' :skip_many :ty_func
 :exturn_dec_func
                 := 'ex' :skip_many :dec_func
+```
