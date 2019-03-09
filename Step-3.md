@@ -32,3 +32,5 @@ buttonClick関数でそれを呼び出すようにします。
 さらにcalc関数はlexicalAnalysis関数を呼び出します。
 lexicalAnalysisは字句解析処理をする関数になります。
 字句解析の処理は複雑なのでとりあえず"hogehoge"と返すだけにしておきます。
+
+calc関数は計算結果を返すことを期待していますが、まだそこまで実装できないのでとりあえずlexicalAnalysisの結果をそのまま返します。
