@@ -62,3 +62,12 @@ function lexicalAnalysis(inputStr) {
     }
 }
 ```
+
+まずinputStrで字句解析をする文字列を受け取る。
+その後切り出したトークンを保存するためにtokenListという配列を用意しておく。
+あとは、inputStrの長さが0になるまで、numCutやopCutでinputStrを削っていく。
+もしnumでもopでもない文字がinputStrに含まれていたらnullを返して終了する。
+
+切り出しの方法は
+inputStr[0]などでinputStrの文字を取り出し、照合をして合っていたらtokenとして切り出す。
+そして、inputStr.slice関数でinputStrから文字を取り除く。
