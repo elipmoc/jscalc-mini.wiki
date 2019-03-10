@@ -13,9 +13,9 @@ function lexicalAnalysis(inputStr) {
     return tokenList;
 
     //トークンの追加
-    function addToken(parseResult) {
-        if (parseResult !== null) {
-            tokenList.push(parseResult);
+    function addToken(cutResult) {
+        if (cutResult !== null) {
+            tokenList.push(cutResult);
             return true;
         }
         return false;
