@@ -10,9 +10,9 @@ class NumExpr {
 
 //2つの式に演算子を適応した結果を返す式木
 class OpExpr {
-    constructor(leftExpr, rightExpr, op) {
+    constructor(leftExpr, rightExpr, opChar) {
         this.leftExpr = leftExpr;
         this.rightExpr = rightExpr;
-        this.op = op;
+        this.opChar = opChar;
     }
 }
