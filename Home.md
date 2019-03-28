@@ -1,1 +1,1 @@
-Welcome to the jscalc-mini wiki!
+まずはStep1から始めよう！
